@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🎵 Advanced Tag Editor
-### Enterprise Edition v9.1.2
+### Enterprise Edition v9.2.0
 
 **A professional-grade audio metadata editor built with Python and PySide6**
 
